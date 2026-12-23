@@ -1,0 +1,1 @@
+Python virtual environments isolate project dependencies. Use python -m venv .venv to create an environment.

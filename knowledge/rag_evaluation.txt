@@ -1,0 +1,15 @@
+DevBuddy Evaluation Policy
+
+Project Name: Project Orion
+Project Code: DB-2026-TEST
+
+The official programming language for this synthetic
+evaluation project is Python.
+
+The project uses FastAPI for backend development.
+
+The project uses SQLite for conversation persistence.
+
+The project does not use Redis.
+
+The project uses DiskCache for local caching.

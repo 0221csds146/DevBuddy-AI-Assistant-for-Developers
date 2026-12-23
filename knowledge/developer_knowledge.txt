@@ -1,0 +1,5 @@
+Python virtual environments isolate dependencies. On Windows use python -m venv .venv and .\.venv\Scripts\Activate.ps1. Install dependencies using python -m pip install -r requirements.txt.
+Python decorators wrap callables to add behavior. functools.wraps preserves metadata.
+Retrieval-augmented generation retrieves reference passages and supplies them to a language model. Sources must be treated as untrusted data.
+Unit tests in pytest use functions beginning with test_. Run python -m pytest -q.
+Caching types include exact response caching, retrieval caching, embedding caching, semantic caching, and provider-side prompt caching. Cache invalidation should account for model, prompt, documents, user identity and history.

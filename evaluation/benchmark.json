@@ -1,0 +1,7 @@
+[
+ {"question":"How do I create a Python virtual environment?","expected_mode":"General","expected_source":"developer_knowledge.txt"},
+ {"question":"Debug this ModuleNotFoundError traceback","expected_mode":"Debugging","expected_source":null},
+ {"question":"Review this function for security issues","expected_mode":"Code review","expected_source":null},
+ {"question":"Create a four-week Python learning plan","expected_mode":"Learning plan","expected_source":null},
+ {"question":"Explain this code line by line","expected_mode":"Code explanation","expected_source":null}
+]

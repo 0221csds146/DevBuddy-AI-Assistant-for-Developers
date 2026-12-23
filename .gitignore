@@ -1,0 +1,84 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# Cache
+cache_data/
+.cache/
+.pytest_cache/
+
+# Local application data
+inbox/
+quarantine/
+uploads/
+logs/
+
+# Sensitive documents
+knowledge/private/
+knowledge/internal/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.coverage
+htmlcov/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# Cache
+cache_data/
+.pytest_cache/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Private data
+inbox/
+quarantine/
+knowledge/private/
+knowledge/internal/
+
+# Logs
+*.log

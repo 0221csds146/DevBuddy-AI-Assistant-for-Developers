@@ -1,0 +1,7 @@
+[
+  {
+    "filename": "invalid.exe",
+    "status": "quarantined",
+    "reason": "Unsupported extension"
+  }
+]
